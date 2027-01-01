@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0C2723">
+<meta property="og:type" content="website">
+<meta property="og:title" content="山说水唱 · 器之歌 —— 一部为器物写的歌剧">
+<meta property="og:description" content="八音（金石土革丝木匏竹）追问一条河，河不肯回答，只唱。序 + 三幕 + 终曲，十六段，约五十二分钟。没有唱词，没有念白。">
+<meta property="og:image" content="https://zhouyaobai.github.io/shanshuoshuichang/assets/comic-hero-bells.jpg">
+<title>山说水唱 · 器之歌 —— 一部为器物写的歌剧</title>
+<meta name="description" content="《山说水唱》：一部为器物写的器乐歌剧。八音（金石土革丝木匏竹）追问一条河，河不肯回答，只唱。序 + 三幕 + 终曲，十六段，约五十二分钟。没有唱词，没有念白。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;900&family=Noto+Sans+SC:wght@400;500&display=swap">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{
+  --dark:#0C2723;
+  --dark-2:#0F302A;
+  --paper:#E4DCCB;
+  --paper-2:#D8CDB4;
+  --ink-l:#E8E1D0;
+  --ink-l-2:#BCC7B8;
+  --ink-d:#16211D;
+  --ink-d-2:#43524B;
+  --gold:#C9A15A;
+  --jade:#5FA08F;
+  --max:1280px;
+  --pad:clamp(20px,4vw,56px);
+  --fs-display:clamp(3.6rem,10.5vw,10rem);
+  --fs-h2:clamp(2rem,4.4vw,4rem);
+  --fs-lg:clamp(1.35rem,2.2vw,2rem);
+  --fs-body:clamp(1.0625rem,1.15vw,1.1875rem);
+  --fs-sm:1rem;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --nav:64px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{
+  margin:0;background:var(--dark);color:var(--ink-l);
+  font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  font-size:var(--fs-body);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:rgba(201,161,90,.18);
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;cursor:pointer;background:none}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+ul{list-style:none}
+.sans{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+section[id]{scroll-margin-top:var(--nav)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+
+/* ---------- nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:60;height:var(--nav);
+  background:var(--dark);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 var(--pad);
+}
+.nav__mark{font-weight:900;font-size:var(--fs-body);letter-spacing:.02em;white-space:nowrap;order:1}
+.nav__links{display:flex;gap:clamp(14px,2vw,30px);align-items:center;font-size:var(--fs-sm);order:2;margin-left:auto}
+.nav__links a{opacity:.86;transition:opacity .2s var(--ease)}
+.nav__links a:hover{opacity:1;color:var(--gold)}
+.nav__links a.is-active{opacity:1;color:var(--gold)}
+.nav__act{color:var(--gold);opacity:1;white-space:nowrap;flex:none;order:3;margin-left:clamp(14px,2vw,30px)}
+.nav__act:hover{color:var(--ink-l)}
+.nav__toggle{display:none;order:4;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;height:calc(100svh - var(--nav));min-height:620px;overflow:clip;background:var(--dark)}
+.hero__text{display:flex;flex-direction:column;padding:clamp(28px,4.5vw,64px) var(--pad) clamp(28px,4.5vw,56px)}
+.hero h1{
+  font-weight:900;font-size:var(--fs-display);line-height:1;letter-spacing:-.02em;
+  margin-top:auto;margin-bottom:clamp(12px,1.8vh,24px);
+}
+.hero__sub{font-size:var(--fs-lg);line-height:1.35;font-weight:600}
+.hero__meta{font-size:var(--fs-sm);color:var(--ink-l-2);margin-top:12px;line-height:1.8}
+.hero__lead{font-size:var(--fs-body);margin-top:clamp(12px,2vh,22px);max-width:26em}
+.hero__cta{margin-top:clamp(20px,3.2vh,36px);display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:52px;padding:0 30px;background:var(--gold);color:#16211D;
+  font-weight:600;font-size:var(--fs-body);line-height:1;
+  transition:transform .18s var(--ease);
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.985)}
+.hero__media{position:relative;overflow:hidden;height:100%}
+.hero__media img{position:absolute;left:0;top:-5%;width:100%;height:110%;object-fit:cover;object-position:50% 46%;animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(0,-1.6%,0)}to{transform:translate3d(0,1.6%,0)}}
+
+/* ---------- story (paper) ---------- */
+.section{padding:clamp(64px,9vh,128px) 0}
+.story{background:var(--paper);color:var(--ink-d)}
+h2{
+  font-weight:900;font-size:var(--fs-h2);line-height:1.08;letter-spacing:-.02em;
+  max-width:16em;text-wrap:balance;
+}
+.story__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,72px);align-items:start;margin-top:clamp(24px,4vh,48px)}
+.statement{font-size:var(--fs-lg);line-height:1.55;font-weight:600;max-width:19em}
+.story__body p{font-size:var(--fs-body);line-height:2;max-width:32em}
+.story__body p+p{margin-top:1.15em}
+.story__band{margin-top:clamp(40px,6vh,88px)}
+.story__band img{width:100%;aspect-ratio:2.35/1;object-fit:cover;object-position:50% 58%}
+figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--ink-d-2)}
+
+
+/* ---------- why (dark-2) ---------- */
+.why{background:var(--dark-2);color:var(--ink-l)}
+.why .statement{max-width:22em;margin-top:clamp(16px,2.6vh,28px)}
+.pairs{margin-top:clamp(22px,3.4vh,44px);max-width:64em}
+.pair{display:grid;grid-template-columns:clamp(120px,13vw,190px) clamp(120px,14vw,200px) 1fr;gap:clamp(12px,2vw,32px);align-items:baseline;padding:clamp(11px,1.6vh,20px) 0}
+.pair__op{font-size:var(--fs-sm);color:var(--ink-l-2);line-height:1.7}
+.pair__me{font-size:var(--fs-body);font-weight:600;color:var(--gold);line-height:1.7}
+.pair__d{font-size:var(--fs-body);line-height:1.8;max-width:30em}
+.why__note{margin-top:clamp(20px,3vh,36px);font-size:var(--fs-body);line-height:1.9;max-width:36em}
+.why__note strong{font-weight:600}
+.why__nots{margin-top:clamp(18px,2.6vh,30px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,32px);max-width:64em}
+.why__nots li{font-size:var(--fs-body);line-height:1.8}
+.why__nots b{display:block;font-weight:600;color:var(--ink-l-2);font-size:var(--fs-sm);margin-bottom:4px}
+
+/* ---------- watch (paper) ---------- */
+.watch{background:var(--paper);color:var(--ink-d)}
+.watch__list{margin-top:clamp(20px,3vh,40px);max-width:64em}
+.watch__item{display:grid;grid-template-columns:clamp(52px,5.4vw,88px) 1fr;gap:clamp(16px,3vw,48px);align-items:start;padding:clamp(16px,2.4vh,32px) 0}
+.watch__num{font-size:var(--fs-h2);font-weight:900;line-height:1;color:var(--ink-d-2)}
+.watch__item h3{font-size:var(--fs-lg);font-weight:600;line-height:1.35}
+.watch__item p{font-size:var(--fs-body);line-height:1.9;margin-top:8px;max-width:32em}
+
+/* ---------- bayin (dark) ---------- */
+.bayin{background:var(--dark-2);color:var(--ink-l)}
+.bayin__list{margin-top:clamp(20px,3vh,40px)}
+.bayin__row{
+  display:grid;grid-template-columns:clamp(60px,6.4vw,100px) clamp(88px,9vw,150px) 1fr;
+  gap:clamp(12px,2vw,32px);align-items:baseline;
+  padding:clamp(12px,1.7vh,22px) 0;
+}
+.bayin__glyph{font-size:var(--fs-h2);font-weight:900;line-height:1;color:var(--jade)}
+.bayin__name{font-size:var(--fs-body);font-weight:600;line-height:1.7}
+.bayin__desc{font-size:var(--fs-body);line-height:1.8;max-width:36em}
+.bayin__photos{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,24px);margin-top:clamp(32px,5vh,72px)}
+.bayin__photos img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.bayin__photos figcaption{color:var(--ink-l-2)}
+
+/* ---------- acts (dark) ---------- */
+.acts{background:var(--dark);color:var(--ink-l);padding-bottom:clamp(24px,4vh,48px)}
+.acts__head{padding-bottom:clamp(8px,2vh,24px)}
+.scene{
+  display:flex;align-items:center;
+  min-height:calc(100svh - var(--nav));
+  padding:clamp(24px,4vh,56px) 0;
+}
+.scene__inner{
+  width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--pad);
+  display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(24px,4vw,72px);align-items:center;
+}
+.scene--rest .scene__inner{max-width:980px;grid-template-columns:1fr}
+.scene h3{font-size:var(--fs-h2);line-height:1.1;font-weight:900;letter-spacing:-.02em;text-wrap:balance}
+.scene__min{font-size:var(--fs-sm);font-weight:600;margin-left:.5em;letter-spacing:0;color:var(--ink-l-2)}
+.onomatopoeia{
+  margin-top:clamp(14px,2.2vh,26px);color:var(--gold);
+  font-size:var(--fs-h2);font-weight:900;line-height:1.25;letter-spacing:.05em;
+}
+.onomatopoeia .grp{display:inline-block;white-space:nowrap}
+.onomatopoeia .grp+.grp{margin-left:.5em}
+.onomatopoeia .ch{display:inline-block;opacity:0;transform:scale(.94);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--i) * 90ms)}
+.onomatopoeia.in .ch{opacity:1;transform:none}
+.scene__beats{margin-top:clamp(16px,2.6vh,32px);max-width:34em}
+.scene__beats li{font-size:var(--fs-body);line-height:1.8;padding:clamp(7px,1.2vh,12px) 0}
+.scene__beats strong{font-weight:600}
+.scene__dur{color:var(--ink-l-2);font-size:var(--fs-sm)}
+.scene__figure{overflow:hidden}
+.scene__figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.scene--tall .scene__figure img{aspect-ratio:3/4}
+.scene__figure figcaption{color:var(--ink-l-2)}
+
+/* ---------- script (dark-2) ---------- */
+.script{background:var(--dark-2);color:var(--ink-l)}
+.script .statement{max-width:26em;margin-top:clamp(14px,2.4vh,26px)}
+.excerpts{margin-top:clamp(28px,4vh,56px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vh,48px) clamp(24px,4vw,72px)}
+.excerpt h3{font-size:var(--fs-lg);font-weight:900;line-height:1.3}
+.excerpt__cast{font-size:var(--fs-sm);color:var(--ink-l-2);margin-top:6px}
+.lines{margin-top:clamp(12px,1.8vh,20px)}
+.lines div{display:grid;grid-template-columns:4.8em 1fr;gap:10px;align-items:baseline;padding:5px 0}
+.lines dt{font-size:var(--fs-sm);font-weight:600;line-height:1.7;color:var(--ink-l-2)}
+.lines dd{font-size:var(--fs-body);line-height:1.7}
+.say{color:var(--gold);font-weight:600;letter-spacing:.03em}
+.tr{color:var(--ink-l-2);font-size:var(--fs-sm);margin-left:.4em}
+.stage{color:var(--ink-l-2);font-size:var(--fs-sm)}
+.script__more{margin-top:clamp(28px,4vh,48px);font-size:var(--fs-body)}
+.script__more a{color:var(--gold);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.script__more a:hover{color:var(--ink-l)}
+
+/* ---------- voices (paper) ---------- */
+.voices{background:var(--paper);color:var(--ink-d)}
+.voices .statement{max-width:24em;margin-top:clamp(16px,2.6vh,28px)}
+.voices__grid{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(10px,1.4vw,18px);margin-top:clamp(28px,4vh,52px)}
+.voice{
+  display:flex;flex-direction:column;align-items:flex-start;gap:8px;
+  padding:clamp(16px,2.2vh,26px) clamp(14px,1.6vw,22px);
+  background:var(--paper-2);text-align:left;
+  transition:transform .18s var(--ease);
+}
+.voice__n{font-size:var(--fs-lg);font-weight:900;line-height:1.1}
+.voice__s{font-size:var(--fs-body);line-height:1.5}
+.voice:hover{background:var(--ink-d);color:var(--paper)}
+.voice:active{transform:scale(.985)}
+.voices__hint{margin-top:clamp(18px,2.6vh,30px);font-size:var(--fs-body);max-width:34em}
+.ladder{margin-top:clamp(36px,5vh,64px);max-width:46em}
+.ladder h3{font-size:var(--fs-lg);font-weight:600;line-height:1.35}
+.ladder__list{list-style:none;padding:0;margin:clamp(12px,2vh,22px) 0 0}
+.ladder__list li{display:grid;grid-template-columns:clamp(26px,2.6vw,40px) 1fr;gap:clamp(10px,1.6vw,20px);align-items:baseline;padding:clamp(7px,1.1vh,12px) 0;font-size:var(--fs-body);line-height:1.75}
+.ladder__k{font-weight:900;font-size:var(--fs-lg);line-height:1;color:var(--ink-d-2)}
+.ladder__list b{font-weight:600}
+
+/* ---------- about (dark) ---------- */
+.about{background:var(--dark-2);color:var(--ink-l)}
+.spec{margin-top:clamp(20px,3vh,40px);max-width:50em}
+.spec div{display:grid;grid-template-columns:clamp(64px,7vw,110px) 1fr;gap:clamp(12px,2vw,32px);padding:clamp(10px,1.5vh,18px) 0}
+.spec dt{font-size:var(--fs-sm);color:var(--ink-l-2);padding-top:.3em}
+.spec dd{font-size:var(--fs-body);line-height:1.8;max-width:38em}
+.about__files{margin-top:clamp(28px,4vh,52px);font-size:var(--fs-body);line-height:2.2;max-width:34em}
+.about__files a{color:var(--gold);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.about__files a:hover{color:var(--ink-l)}
+
+/* ---------- footer ---------- */
+.foot{background:var(--dark);color:var(--ink-l);padding:clamp(56px,8vh,104px) 0 clamp(36px,5vh,64px)}
+.foot__mark{font-weight:900;font-size:var(--fs-display);line-height:1;letter-spacing:-.03em}
+.foot__credits{margin-top:clamp(24px,4vh,48px);font-size:var(--fs-sm);line-height:1.9;color:var(--ink-l-2);max-width:44em}
+.foot__note{margin-top:16px;font-size:var(--fs-sm);color:var(--ink-l-2)}
+
+/* ---------- motion ---------- */
+.js [data-reveal]{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:calc(var(--d,0) * 1ms)}
+.js [data-reveal].in{opacity:1;transform:none}
+.js .scene__figure img{transform:scale(1.04);transition:transform 1.2s var(--ease)}
+.js .scene__figure.in img{transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .voices__grid{grid-template-columns:repeat(3,1fr)}
+  .voice:last-child{grid-column:1 / -1}
+}
+@media (max-width:900px){
+  .nav__act{margin-left:auto;padding-left:16px;line-height:44px}
+  .nav__toggle{display:flex;align-items:center;min-height:44px;padding-left:16px;font-size:var(--fs-sm);color:var(--ink-l);opacity:.86}
+  .nav__links{
+    display:none;position:absolute;top:var(--nav);left:0;right:0;flex-direction:column;
+    align-items:stretch;gap:0;background:var(--dark-2);padding:6px var(--pad) 14px;
+    font-size:var(--fs-body);box-shadow:0 16px 32px rgba(0,0,0,.28);
+  }
+  .nav__links.open{display:flex}
+  .nav__links a{display:flex;align-items:center;min-height:48px;opacity:.9}
+  .hero{grid-template-columns:1fr;height:auto;min-height:0}
+  .hero__text{padding-top:20px;padding-bottom:26px}
+  .hero h1{margin-top:0}
+  .hero__media{height:52svh;min-height:300px}
+  .story__grid{grid-template-columns:1fr}
+  .bayin__row{grid-template-columns:60px 1fr;row-gap:4px}
+  .pair{grid-template-columns:1fr;row-gap:2px}
+  .why__nots{grid-template-columns:1fr;gap:12px}
+  .watch__item{grid-template-columns:44px 1fr;gap:14px}
+  .excerpts{grid-template-columns:1fr}
+  .lines div{grid-template-columns:4.2em 1fr}
+  .bayin__desc{grid-column:1 / -1}
+  .bayin__photos{grid-template-columns:repeat(2,1fr)}
+  .scene{min-height:0;padding:clamp(32px,6vh,56px) 0}
+  .scene__inner{grid-template-columns:1fr}
+  .scene__figure{margin-top:24px}
+  .scene--tall .scene__figure img{aspect-ratio:4/3}
+  .voices__grid{grid-template-columns:repeat(2,1fr)}
+  .spec div{grid-template-columns:1fr}
+  .spec dt{padding-top:0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js [data-reveal],.js .scene__figure img{opacity:1;transform:none}
+  .onomatopoeia .ch{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav__mark" href="#top">山说水唱</a>
+  <a class="nav__act" href="山说水唱_剧本.md">读剧本</a>
+  <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navLinks">目录</button>
+  <div class="nav__links" id="navLinks" aria-label="章节导航">
+    <a href="#story">故事</a>
+    <a href="#why">为什么是歌剧</a>
+    <a href="#bayin">八音</a>
+    <a href="#acts">分幕</a>
+    <a href="#script">剧本</a>
+    <a href="#voices">学声众</a>
+    <a href="#about">关于</a>
+  </div>
+</nav>
+
+<main id="top">
+
+<!-- ===== 首屏 ===== -->
+<section class="hero">
+  <div class="hero__text">
+    <h1>山说水唱</h1>
+    <p class="hero__sub">器之歌 · 一部为器物写的歌剧</p>
+    <p class="hero__meta sans">序 · 三幕 · 终曲　　十六段　　约五十二分钟　　中国八音</p>
+    <p class="hero__lead">一座山用八件乐器，一遍遍问同一条河：你是谁。河不回答，只唱；等乐器都坏了，它们才第一次唱成歌。全剧没有唱词，没有念白。</p>
+    <div class="hero__cta">
+      <a class="btn" href="#story">先读故事</a>
+    </div>
+  </div>
+  <div class="hero__media">
+    <img src="assets/comic-hero-bells.jpg" alt="国风漫画插图：展柜里悬挂着一架编钟与一排编磬" width="1066" height="1600" fetchpriority="high">
+  </div>
+</section>
+
+<!-- ===== 故事 ===== -->
+<section class="story section" id="story">
+  <div class="wrap">
+    <h2 data-reveal>山会说话，水只会唱</h2>
+    <div class="story__grid">
+      <p class="statement" data-reveal>八音都是人手做的，为“说”而造。水不在八音之列：没人能把水做成一件乐器。</p>
+      <div class="story__body">
+        <p data-reveal>金、石、土、革、丝、木、匏、竹，八件东西会断句、会计数、会追问。山一遍遍问“你是谁”，水从不解释，每问一次，就换一段旋律。</p>
+        <p data-reveal>第二幕里，物与物第一次“同意”：笙叠出了和声，山第一次沉默。可水唱到一半，自己停了。</p>
+        <p data-reveal>河不答，山决定自己合：八件器第一次齐鸣，却因为要合，一件件坏掉——钟裂、磬碎、埙漏气、弦断、梆子开裂、鼓皮松。碎掉的东西没有停，接着合：节奏连成线，线成了调，山第一次唱了出来。水这时才开口，只给了一个音：山自己的那个音。</p>
+        <p data-reveal>终曲《器之歌》，碎了的器不修好，带着碎合成一支歌；人第一次跟器同一个音，然后一声“嘘”，散场。</p>
+      </div>
+    </div>
+    <figure class="story__band" data-reveal>
+      <img src="assets/comic-huangshan.jpg" alt="国风漫画插图：黄山群峰立在云海之上，近处是松树" loading="lazy" width="1600" height="681">
+      <figcaption class="sans">黄山云海 · 国风漫画插图（题材示意）</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== 为什么是歌剧 ===== -->
+<section class="why section" id="why">
+  <div class="wrap">
+    <h2 data-reveal>把嗓子换成乐器，它还是歌剧</h2>
+    <p class="statement" data-reveal>歌剧靠角色、冲突、宣叙、咏叹、重唱、合唱和终曲成立。本剧一件不少，只是没有人唱。</p>
+    <div class="pairs">
+      <div class="pair" data-reveal>
+        <p class="pair__op">宣叙调：说话、追问、推进</p>
+        <p class="pair__me">木梆子《问》</p>
+        <p class="pair__d">咑咑，咑咑咑，咑—咑：一句比一句紧，问的是“你是谁”。</p>
+      </div>
+      <div class="pair" data-reveal>
+        <p class="pair__op">咏叹调：情到顶只能唱</p>
+        <p class="pair__me">笛《竹》</p>
+        <p class="pair__d">一口气不断的三分钟，全剧最好听，也最不需要被听懂。</p>
+      </div>
+      <div class="pair" data-reveal>
+        <p class="pair__op">重唱：两方第一次同意</p>
+        <p class="pair__me">笙《匏》</p>
+        <p class="pair__d">全剧唯一的和声叠出来了，山第一次沉默。</p>
+      </div>
+      <div class="pair" data-reveal>
+        <p class="pair__op">合唱队：站在旁边应和</p>
+        <p class="pair__me">学声众</p>
+        <p class="pair__d">只用拟声词，永远慢半拍。歌队退化成还没学会说话的人。</p>
+      </div>
+      <div class="pair" data-reveal>
+        <p class="pair__op">终曲：所有人合到一处</p>
+        <p class="pair__me">《器之歌》</p>
+        <p class="pair__d">说部、唱部、合部、散部；八方与学声众同一个音、同一个拍——全剧唯一一次。</p>
+      </div>
+    </div>
+    <p class="why__note" data-reveal><strong>为什么不是音乐会：</strong>音乐会让人听“乐器奏得多好”，歌剧让人追“谁在要什么”。八件乐器各有一个想要的、一个怕的，怕的最后都发生了；它们追问、沉默、坏掉、再合起来。它可以没有布景，不能没有戏。</p>
+    <ul class="why__nots">
+      <li data-reveal><b>不是乐器科普</b>没有解说，没有主持人，不会告诉你“这是埙”。</li>
+      <li data-reveal><b>不是配乐朗诵</b>没有唱词，没有念白：器的“台词”是奏法，人的台词只有拟声词。</li>
+      <li data-reveal><b>不是人声歌剧改器乐版</b>没有唱词，没有语言，也没搬用任何现成旋律。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 怎么看 ===== -->
+<section class="watch section" id="watch">
+  <div class="wrap">
+    <h2 data-reveal>进场前，只记四件事</h2>
+    <div class="watch__list">
+      <div class="watch__item" data-reveal>
+        <span class="watch__num" aria-hidden="true">一</span>
+        <div>
+          <h3>听“断”和“不断”</h3>
+          <p>说＝点、断、计数（梆子、鼓、磬）；唱＝线、连、呼吸（箫、笛、二胡、笙）。分得清这两种，全剧就听懂了。</p>
+        </div>
+      </div>
+      <div class="watch__item" data-reveal>
+        <span class="watch__num" aria-hidden="true">二</span>
+        <div>
+          <h3>记着第一幕那个悬着的音</h3>
+          <p>箫在《你是谁》里悬了一个长音，一直没落下来，到终曲唱部才落回山自己的那个音。不懂乐理也听得出来：一口气吊到最后一刻才松。</p>
+        </div>
+      </div>
+      <div class="watch__item" data-reveal>
+        <span class="watch__num" aria-hidden="true">三</span>
+        <div>
+          <h3>数编钟的三击</h3>
+          <p>序幕末第一击，立规矩；水停时第二击，定局；散部第三击，收场。三击走完，全剧结束。</p>
+        </div>
+      </div>
+      <div class="watch__item" data-reveal>
+        <span class="watch__num" aria-hidden="true">四</span>
+        <div>
+          <h3>盯住那支木梆</h3>
+          <p>全剧只有它在数。它一裂，台上就没有钟了：后来碎物的节奏不是谁数出来的，终曲那一个拍靠的是同一口气。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 八音 ===== -->
+<section class="bayin section" id="bayin">
+  <div class="wrap">
+    <h2 data-reveal>八件人造的东西，各有各怕的</h2>
+    <ul class="bayin__list">
+      <li class="bayin__row" data-reveal>
+        <span class="bayin__glyph" aria-hidden="true">金</span>
+        <h3 class="bayin__name">编钟</h3>
+        <p class="bayin__desc">维持秩序。全剧只说三次，开口即定局。怕：敲完没人听。</p>
+      </li>
+      <li class="bayin__row" data-reveal>
+        <span class="bayin__glyph" aria-hidden="true">石</span>
+        <h3 class="bayin__name">磬</h3>
+        <p class="bayin__desc">只在高处，应和，不回答。怕：掉下来。</p>
+      </li>
+      <li class="bayin__row" data-reveal>
+        <span class="bayin__glyph" aria-hidden="true">土</span>
+        <h3 class="bayin__name">埙</h3>
+        <p class="bayin__desc">最老的声音，气多音少，一句要喘三次。怕：漏气。</p>
+      </li>
+      <li class="bayin__row" data-reveal>
+        <span class="bayin__glyph" aria-hidden="true">革</span>
+        <h3 class="bayin__name">鼓</h3>
+        <p class="bayin__desc">不参与对话，它是场：谁停它都不停，它一停戏就塌。怕：皮松。</p>
+      </li>
+      <li class="bayin__row" data-reveal>
+        <span class="bayin__glyph" aria-hidden="true">丝</span>
+        <h3 class="bayin__name">二胡、琵琶</h3>
+        <p class="bayin__desc">情感最满，也最容易碎；水怒起来，是它的扫弦。怕：弦断。</p>
+      </li>
+      <li class="bayin__row" data-reveal>
+        <span class="bayin__glyph" aria-hidden="true">木</span>
+        <h3 class="bayin__name">梆子</h3>
+        <p class="bayin__desc">全剧只有它在数，计数、追问：咑咑，咑咑咑。它一裂，台上就没有钟了。怕：开裂。</p>
+      </li>
+      <li class="bayin__row" data-reveal>
+        <span class="bayin__glyph" aria-hidden="true">匏</span>
+        <h3 class="bayin__name">笙</h3>
+        <p class="bayin__desc">全剧唯一的和声体，众人之声。怕：一管不响。</p>
+      </li>
+      <li class="bayin__row" data-reveal>
+        <span class="bayin__glyph" aria-hidden="true">竹</span>
+        <h3 class="bayin__name">笛、箫</h3>
+        <p class="bayin__desc">水不现身，只有它的声音；唯一能唱长句的，一口气不断。怕：没气。</p>
+      </li>
+    </ul>
+
+    <div class="bayin__photos">
+      <figure data-reveal>
+        <img src="assets/comic-drum.jpg" alt="国风漫画插图：一只彩绘陶鼓，鼓身有纹样" loading="lazy" width="1279" height="1600">
+        <figcaption class="sans">陶鼓 · 革 · 国风漫画插图</figcaption>
+      </figure>
+      <figure data-reveal>
+        <img src="assets/comic-xun.jpg" alt="国风漫画插图：展柜灯光下一枚陶埙，上有吹孔与指孔" loading="lazy" width="1279" height="1600">
+        <figcaption class="sans">陶埙 · 土 · 国风漫画插图</figcaption>
+      </figure>
+      <figure data-reveal>
+        <img src="assets/comic-dizi.jpg" alt="国风漫画插图：木板上并排摆着大小不一的一排竹笛，笛身系着红色中国结" loading="lazy" width="1279" height="1600">
+        <figcaption class="sans">竹笛 · 竹 · 国风漫画插图</figcaption>
+      </figure>
+      <figure data-reveal>
+        <img src="assets/comic-sheng.jpg" alt="国风漫画插图：展柜里一支笙与一只木雕木鱼摆在一起" loading="lazy" width="1279" height="1600">
+        <figcaption class="sans">笙与木鱼 · 匏、木 · 国风漫画插图</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 分幕 ===== -->
+<section class="acts" id="acts">
+  <div class="wrap acts__head">
+    <h2 data-reveal>从木头应声，到器成歌</h2>
+  </div>
+
+  <article class="scene scene--rest">
+    <div class="scene__inner">
+      <div class="scene__text">
+        <h3>序幕《未成器》</h3>
+        <p class="onomatopoeia" data-split>咑　咑</p>
+        <ul class="scene__beats">
+          <li data-reveal>开演前十分钟，学声众散坐在观众席里学世界：风、雨、火，还有学观众自己的咳嗽。</li>
+          <li data-reveal>暗场，声音依次停。台面上落下三样东西：石 嗒，原木 咚，一瓢水 哗。</li>
+          <li data-reveal>人学得会点，学不会线：学水三次，都断在半路，放弃了。</li>
+          <li data-reveal>木头无人触碰，自己应了两声。金第一击。</li>
+        <li class="scene__dur" data-reveal>本场全长 5′</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="scene__inner">
+      <div class="scene__text">
+        <h3>第一幕《山说》</h3>
+        <p class="onomatopoeia" data-split>呜—　呜—　呜</p>
+        <ul class="scene__beats">
+          <li data-reveal><strong>《问》</strong> 3′　木梆子、回声组：数着追问，一句比一句长。</li>
+          <li data-reveal><strong>《土》</strong> 2.5′　埙、火组：一句喘三次，说不下去。</li>
+          <li data-reveal><strong>《石》</strong> 2.5′　磬：石一响，学声众全体闭嘴。</li>
+          <li data-reveal><strong>《鼓》</strong> 2.5′　幕后心跳从暗处透出来，所有人第一次同一口气。</li>
+          <li data-reveal><strong>《你是谁》</strong> 4.5′　四器合问；箫第一次出声，一个悬着的长音，不答。</li>
+        <li class="scene__dur" data-reveal>本场全长 15′</li>
+        </ul>
+      </div>
+      <figure class="scene__figure" data-reveal>
+        <img src="assets/comic-bianzhong.jpg" alt="国风漫画插图：展台上三枚青铜编钟，背后是编钟结构的线描图" loading="lazy" width="1600" height="1200">
+        <figcaption class="sans">编钟 · 国风漫画插图</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="scene__inner">
+      <div class="scene__text">
+        <h3>第二幕《水唱》</h3>
+        <p class="onomatopoeia" data-split>滴答　滴答　沙沙沙</p>
+        <ul class="scene__beats">
+          <li data-reveal><strong>《一滴》</strong> 2.5′　箫、雨组：人学雨，越学越错，错成卡农。</li>
+          <li data-reveal><strong>《丝》</strong> 3′　二胡：唱到最高处，弦断。</li>
+          <li data-reveal><strong>《竹》</strong> 3′　笛的华彩：一口气不断，全剧最好听。</li>
+          <li data-reveal><strong>《匏》</strong> 3′　笙：物与物第一次同意，山第一次沉默。</li>
+          <li data-reveal><strong>《琵琶》</strong> 2′　水也会怒；鼓全剧唯一一次接话。</li>
+          <li data-reveal><strong>《水少》</strong> 2.5′　水自己停了，全体学“滴”，一滴也没有；金第二击。</li>
+        <li class="scene__dur" data-reveal>本场全长 16′</li>
+        </ul>
+      </div>
+      <figure class="scene__figure" data-reveal>
+        <img src="assets/comic-liriver.jpg" alt="国风漫画插图：漓江水面与两岸的喀斯特群峰" loading="lazy" width="1600" height="1200">
+        <figcaption class="sans">漓江 · 国风漫画插图</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="scene scene--tall">
+    <div class="scene__inner">
+      <div class="scene__text">
+        <h3>第三幕《合》</h3>
+        <p class="onomatopoeia" data-split>咑 呜 当 咚</p>
+        <ul class="scene__beats">
+          <li data-reveal>无水，无人：箫架在架上，没人吹。八件器第一次自己合。</li>
+          <li data-reveal><strong>《合》</strong> 2.5′　越合越紧，越紧越碎：磬碎、弦断、埙漏气、梆裂、鼓皮松、钟裂、笙一管不响、笛没气。学声众第一次只听，不学。</li>
+          <li data-reveal><strong>《崩》</strong> 2.5′　碎物接着合：先是节奏，节奏连成线，线成了调，山第一次唱。</li>
+          <li data-reveal><strong>《一句话》</strong> 1′　水说一个干单音：不颤，不连，就一拍——那是山的音。</li>
+        <li class="scene__dur" data-reveal>本场全长 6′</li>
+        </ul>
+      </div>
+      <figure class="scene__figure" data-reveal>
+        <img src="assets/comic-erhu.jpg" alt="国风漫画插图：一支立着的二胡，琴筒朝下，弓斜靠在琴杆旁" loading="lazy" width="1200" height="1600">
+        <figcaption class="sans">二胡 · 国风漫画插图</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="scene__inner">
+      <div class="scene__text">
+        <h3>终曲《器之歌》</h3>
+        <p class="onomatopoeia" data-split>嘘—</p>
+        <ul class="scene__beats">
+          <li data-reveal>碎了的器不修好，就这样上台：磬是片，梆是两半，二胡一根弦，埙漏着气，鼓皮松着，钟裂着。</li>
+          <li data-reveal><strong>说部</strong>　五件用碎了的样子各说一句，再叠在一起，第一次叠成句法。</li>
+          <li data-reveal><strong>唱部</strong>　二胡、笙、笛接过去，唱成一支歌；第一幕悬着的那个长音，终于落回山自己的音。</li>
+          <li data-reveal><strong>合部</strong>　八方与学声众同一个音、同一个拍、同一口气——全剧唯一一次，不差半拍。</li>
+          <li data-reveal><strong>散部</strong>　金第三击；八音渐散；学声众一声“嘘”，渐弱到没有。</li>
+        <li class="scene__dur" data-reveal>本场全长 10′</li>
+        </ul>
+      </div>
+      <figure class="scene__figure" data-reveal>
+        <img src="assets/comic-dizi-players.jpg" alt="国风漫画插图：舞台灯光下，几位乐手横握竹笛吹奏，面前是谱架" loading="lazy" width="1600" height="1200">
+        <figcaption class="sans">吹笛的乐手 · 国风漫画插图</figcaption>
+      </figure>
+    </div>
+  </article>
+</section>
+
+<!-- ===== 剧本选读 ===== -->
+<section class="script section" id="script">
+  <div class="wrap">
+    <h2 data-reveal>剧本怎么读</h2>
+    <p class="statement" data-reveal>拟声字就是台上的声音；括号里的话不是台词，是译意——台上一个字不说。每一句说完，都留一秒的空位。</p>
+    <div class="excerpts">
+      <article class="excerpt" data-reveal>
+        <h3>序幕《未成器》· 木头自己</h3>
+        <p class="excerpt__cast sans">木梆 ↔ 学声众</p>
+        <dl class="lines">
+          <div><dt>木梆</dt><dd><span class="say">咑　咑</span><span class="tr">（干、准、短）</span></dd></div>
+          <div><dt>学声众</dt><dd><span class="say">咑…</span><span class="tr">（晚半拍，低半音）</span></dd></div>
+          <div><dt>木梆</dt><dd><span class="say">咑　咑</span><span class="tr">（同样力度，同样间隔：不理会）</span></dd></div>
+          <div><dt>学声众</dt><dd><span class="say">咑</span><span class="tr">（慢了整拍，木梆已经说完）</span></dd></div>
+          <div><dt>木梆</dt><dd><span class="say">……</span></dd></div>
+        </dl>
+      </article>
+
+      <article class="excerpt" data-reveal>
+        <h3>五《你是谁》· 幕落</h3>
+        <p class="excerpt__cast sans">木梆、埙、磬、鼓 ↔ 箫</p>
+        <dl class="lines">
+          <div><dt>四器</dt><dd><span class="say">咑 呜 当 咚 ‖ ↗</span><span class="tr">（叠成一句，抬上去）</span></dd></div>
+          <div><dt>箫</dt><dd><span class="say">—— ○</span><span class="tr">（一个长音，很高，不动）</span></dd></div>
+          <div><dt>木梆</dt><dd><span class="say">咑？</span><span class="tr">（等它往下说）</span></dd></div>
+          <div><dt>箫</dt><dd><span class="say">○</span><span class="tr">（同一个长音：不解决，不回答，不重复）</span></dd></div>
+          <div><dt class="stage">幕落</dt><dd><span class="stage">落在这个悬着不落的长音上。</span></dd></div>
+        </dl>
+      </article>
+
+      <article class="excerpt" data-reveal>
+        <h3>十二《合》· 崩</h3>
+        <p class="excerpt__cast sans">八件器（学声众只听）</p>
+        <dl class="lines">
+          <div><dt>木梆</dt><dd><span class="say">咑咑咑咑咑咑</span><span class="tr">（越数越急）</span></dd></div>
+          <div><dt>磬</dt><dd><span class="say">当— 嗒啷</span><span class="tr">（从高处掉下来：碎）</span></dd></div>
+          <div><dt>二胡</dt><dd><span class="say">↗ …… 嘣</span><span class="tr">（弦断）</span></dd></div>
+          <div><dt>埙</dt><dd><span class="say">呜　嘶——</span><span class="tr">（漏气）</span></dd></div>
+          <div><dt>木梆</dt><dd><span class="say">咑</span><span class="tr">（闷响：裂了——全剧的钟，停了）</span></dd></div>
+          <div><dt>鼓</dt><dd><span class="say">咚　噗</span><span class="tr">（皮松）</span></dd></div>
+          <div><dt>编钟</dt><dd><span class="say">当——</span><span class="tr">（裂：一个音裂成两个打架的泛音）</span></dd></div>
+          <div><dt>学声众</dt><dd><span class="say">……</span><span class="tr">（第一次只听，不学）</span></dd></div>
+        </dl>
+      </article>
+
+      <article class="excerpt" data-reveal>
+        <h3>十四《一句话》　1′</h3>
+        <p class="excerpt__cast sans">水 ↔ 全体</p>
+        <dl class="lines">
+          <div><dt class="stage">静</dt><dd><span class="stage">台上无人动。</span></dd></div>
+          <div><dt>水</dt><dd><span class="say">•</span><span class="tr">（干、短、不颤、不连，就一拍——是山刚才唱的那个音）</span></dd></div>
+          <div><dt>学声众</dt><dd><span class="say">……</span></dd></div>
+          <div><dt class="stage">全剧</dt><dd><span class="stage">水把山的那一声学了一遍。全剧学得最准的一次。</span></dd></div>
+        </dl>
+      </article>
+    </div>
+    <p class="script__more"><a href="山说水唱_剧本.md">读全本剧本（十六段，含对白与调度）</a></p>
+  </div>
+</section>
+
+<!-- ===== 学声众 ===== -->
+<section class="voices section" id="voices">
+  <div class="wrap">
+    <h2 data-reveal>学得会点，学不会线</h2>
+    <p class="statement" data-reveal>学声众是副角，八到十六人，开演时坐在观众席里。他们没有词，只有拟声；学每一样东西都慢半拍、低半度、差半口气。</p>
+    <div class="voices__grid">
+      <button class="voice" type="button" data-say="呼—— 呼—— 呜——">
+        <span class="voice__n">风</span><span class="voice__s">呼—　呜—</span>
+      </button>
+      <button class="voice" type="button" data-say="滴答 滴答 沙沙沙">
+        <span class="voice__n">雨</span><span class="voice__s">滴答　沙沙沙</span>
+      </button>
+      <button class="voice" type="button" data-say="噼啪 噼啪 噼啪">
+        <span class="voice__n">火</span><span class="voice__s">噼啪　噼啪</span>
+      </button>
+      <button class="voice" type="button" data-say="哈 嗯 嗒">
+        <span class="voice__n">回声</span><span class="voice__s">哈　嗯　嗒</span>
+      </button>
+      <button class="voice" type="button" data-say="呜">
+        <span class="voice__n">无名</span><span class="voice__s">呜—</span>
+      </button>
+    </div>
+    <p class="voices__hint" id="voiceHint" aria-live="polite">点一下，让它学一声。学出来的一定不准，这正是他们在剧里的样子。</p>
+
+    <div class="ladder">
+      <h3 data-reveal>学准的台阶：全剧都在学声，学得最准的，最后是水</h3>
+      <ol class="ladder__list">
+        <li data-reveal><span class="ladder__k">0</span><span>序幕起，一直到全剧：一次都不准——晚半拍，轻一半，低半音。</span></li>
+        <li data-reveal><span class="ladder__k">1</span><span><b>《鼓》</b>　齐了。但不是学，是活。</span></li>
+        <li data-reveal><span class="ladder__k">2</span><span><b>《匏》</b>　差得最少，几乎准了。</span></li>
+        <li data-reveal><span class="ladder__k">3</span><span><b>《崩》</b>　第一次学准了：因为那是规整的点。</span></li>
+        <li data-reveal><span class="ladder__k">4</span><span><b>《一句话》</b>　水把山的那一声学了一遍——全剧最准的一次。</span></li>
+        <li data-reveal><span class="ladder__k">5</span><span><b>《器之歌》合部</b>　人器同一个音，不差半拍。</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 关于 ===== -->
+<section class="about section" id="about">
+  <div class="wrap">
+    <h2 data-reveal>关于这部戏</h2>
+    <dl class="spec">
+      <div data-reveal><dt class="sans">体裁</dt><dd>器乐歌剧。序 + 三幕 + 终曲，十六段</dd></div>
+      <div data-reveal><dt class="sans">时长</dt><dd>约五十二分钟，不设中场</dd></div>
+      <div data-reveal><dt class="sans">编制</dt><dd>中国八音：金、石、土、革、丝、木、匏、竹；学声众八到十六人</dd></div>
+      <div data-reveal><dt class="sans">调子</dt><dd>未定。主音、调式、速度、配器与记谱留白，另稿再定</dd></div>
+      <div data-reveal><dt class="sans">语言</dt><dd>没有唱词，没有念白；器用奏法说话，人只用拟声词</dd></div>
+      <div data-reveal><dt class="sans">进度</dt><dd>创作中。全剧大纲与剧本第一稿已完成；序幕已有声音台本与试听提示词</dd></div>
+    </dl>
+    <p class="about__files">
+      <a href="山说水唱_剧本.md">剧本（第一稿）</a>　
+      <a href="山说水唱_全剧大纲.md">全剧大纲</a>　
+      <a href="story-bible.md">story-bible</a>　
+      <a href="序曲_未成器.md">序曲《未成器》</a>
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__mark">山说水唱</p>
+    <div class="foot__credits sans">
+      <p>插图：本站十幅国风漫画插图均为本剧所作（非剧照，不作实景记录），按剧情与八音题材绘制。</p>
+    </div>
+    <p class="foot__note sans">《山说水唱》· 器之歌 —— 一部为器物写的歌剧　·　创作中</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 拟声台词逐字拆开（签名动作：像敲出来一样） */
+  document.querySelectorAll('.onomatopoeia[data-split]').forEach(function(el){
+    var text = el.textContent.trim(), frag = document.createDocumentFragment(), i = 0;
+    text.split(/\u3000+|\s+/).forEach(function(token){
+      if (!token) return;
+      var g = document.createElement('span'); g.className = 'grp';
+      Array.from(token).forEach(function(c){
+        var s = document.createElement('span');
+        s.className = 'ch'; s.textContent = c; s.style.setProperty('--i', i++);
+        g.appendChild(s);
+      });
+      frag.appendChild(g);
+    });
+    el.textContent = ''; el.appendChild(frag);
+  });
+
+  /* 入场：零件按 90ms 交错 */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+
+  document.querySelectorAll('[data-reveal], .onomatopoeia[data-split]').forEach(function(el, idx){
+    el.style.setProperty('--d', (idx % 4) * 90);
+    if (reduce) el.classList.add('in'); else io.observe(el);
+  });
+
+  /* 导航：读到哪一节，亮哪一项；窄屏把当前项滑进视野 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav__links a[href^="#"]'));
+  var spySecs = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setNavActive(id){
+    navLinks.forEach(function(a){
+      var on = a.getAttribute('href') === '#' + id;
+      a.classList.toggle('is-active', on);
+      if (!on) return;
+      var p = a.parentNode;
+      if (p.scrollWidth <= p.clientWidth + 4) return;
+      var r = a.getBoundingClientRect(), pr = p.getBoundingClientRect();
+      p.scrollTo({ left: p.scrollLeft + (r.left - pr.left) - (pr.width - r.width) / 2, behavior: reduce ? 'auto' : 'smooth' });
+    });
+  }
+  if ('IntersectionObserver' in window && spySecs.length) {
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) setNavActive(e.target.id); });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    spySecs.forEach(function(s){ spy.observe(s); });
+  }
+  /* 窄屏目录：点「目录」展开/收起 */
+  var navToggle = document.querySelector('.nav__toggle');
+  var navPanel = document.getElementById('navLinks');
+  if (navToggle && navPanel) {
+    var closeNav = function(){ navPanel.classList.remove('open'); navToggle.setAttribute('aria-expanded', 'false'); };
+    navToggle.addEventListener('click', function(){
+      var open = navPanel.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navPanel.addEventListener('click', function(e){ if (e.target.closest('a')) closeNav(); });
+    document.addEventListener('click', function(e){
+      if (navPanel.classList.contains('open') && !e.target.closest('.nav')) closeNav();
+    });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeNav(); });
+  }
+
+  /* 学声众：点一下，让它学一声（机器嗓，学不准正是重点） */
+  var hint = document.getElementById('voiceHint');
+  var canSpeak = 'speechSynthesis' in window;
+  document.querySelectorAll('.voice').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var say = btn.getAttribute('data-say') || '';
+      var name = btn.querySelector('.voice__n').textContent;
+      if (canSpeak) {
+        try {
+          window.speechSynthesis.cancel();
+          var u = new SpeechSynthesisUtterance(say);
+          u.lang = 'zh-CN'; u.rate = 0.82; u.pitch = 1.05;
+          window.speechSynthesis.speak(u);
+        } catch (err) {}
+      }
+      if (hint) hint.textContent = canSpeak ? ('「' + name + '」学了一声：' + say + '。慢了半拍，还是学不准。') : ('「' + name + '」：' + say + '（这台设备没有开口，只能看字。）');
+    });
+  });
+})();
+</script>
+</body>
+</html>
