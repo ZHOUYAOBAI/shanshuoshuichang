@@ -250,7 +250,7 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
   .nav__links{
     display:none;position:absolute;top:var(--nav);left:0;right:0;flex-direction:column;
     align-items:stretch;gap:0;background:var(--dark-2);padding:6px var(--pad) 14px;
-    font-size:var(--fs-body);box-shadow:0 16px 32px rgba(0,0,0,.28);
+    font-size:var(--fs-body);
   }
   .nav__links.open{display:flex}
   .nav__links a{display:flex;align-items:center;min-height:48px;opacity:.9}
@@ -308,7 +308,7 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
     <h1>山说水唱</h1>
     <p class="hero__sub">器之歌 · 一部为器物写的歌剧</p>
     <p class="hero__meta sans">序 · 三幕 · 终曲　　十六段　　约五十二分钟　　中国八音</p>
-    <p class="hero__lead">一座山用八件乐器，一遍遍问同一条河：你是谁。河不回答，只唱；等乐器都坏了，它们才第一次唱成歌。全剧没有唱词，没有念白。</p>
+    <p class="hero__lead">山拿八件乐器，一遍又一遍问同一条河：你是谁。河不答，只唱。等到乐器一件件坏了，八件东西才第一次凑成一支歌。全剧没有唱词，也没有念白。</p>
     <div class="hero__cta">
       <a class="btn" href="#story">先读故事</a>
     </div>
@@ -321,14 +321,14 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
 <!-- ===== 故事 ===== -->
 <section class="story section" id="story">
   <div class="wrap">
-    <h2 data-reveal>山会说话，水只会唱</h2>
+    <h2 data-reveal>山问了整整三幕，水只回来一个音</h2>
     <div class="story__grid">
-      <p class="statement" data-reveal>八音都是人手做的，为“说”而造。水不在八音之列：没人能把水做成一件乐器。</p>
+      <p class="statement" data-reveal>八音是人手做的八件东西，做出来就是为了出声。水不在八音里，因为水做不成乐器。</p>
       <div class="story__body">
-        <p data-reveal>金、石、土、革、丝、木、匏、竹，八件东西会断句、会计数、会追问。山一遍遍问“你是谁”，水从不解释，每问一次，就换一段旋律。</p>
-        <p data-reveal>第二幕里，物与物第一次“同意”：笙叠出了和声，山第一次沉默。可水唱到一半，自己停了。</p>
-        <p data-reveal>河不答，山决定自己合：八件器第一次齐鸣，却因为要合，一件件坏掉——钟裂、磬碎、埙漏气、弦断、梆子开裂、鼓皮松。碎掉的东西没有停，接着合：节奏连成线，线成了调，山第一次唱了出来。水这时才开口，只给了一个音：山自己的那个音。</p>
-        <p data-reveal>终曲《器之歌》，碎了的器不修好，带着碎合成一支歌；人第一次跟器同一个音，然后一声“嘘”，散场。</p>
+        <p data-reveal>这八件东西脾气各不相同：梆子和鼓管断句、管计数，编钟一响就算定了规矩，埙和笛、箫靠一口气把话拖长。山一遍遍问“你是谁”，水不应，每问一次，换一段旋律。</p>
+        <p data-reveal>第二幕《水唱》里，笙把几个音叠在一起，台上第一次有了和声，山那边第一次没了声音。可水唱到一半，自己停了。</p>
+        <p data-reveal>河不答，山就决定自己来合。第三幕里八件器一起响，为了合到一处，坏事跟着来了：磬碎了，二胡的弦断了，埙漏了气，梆子裂开，鼓皮松了，编钟也裂了，笙有一管不响，笛子没了气。坏了的器物没有停。它们接着响，先是零碎的节奏，后来连成一条线，线又成了调，山第一次唱出了声。水到这时才开口，只给一个音，就是山刚才唱的那个音。</p>
+        <p data-reveal>终曲《器之歌》里，坏了的乐器不修，就那么上台，碎着唱完最后一段。到合部，学声众第一次跟器物落在同一个音上。散部最后一声“嘘”，戏就结束了。</p>
       </div>
     </div>
     <figure class="story__band" data-reveal>
@@ -341,40 +341,40 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
 <!-- ===== 为什么是歌剧 ===== -->
 <section class="why section" id="why">
   <div class="wrap">
-    <h2 data-reveal>把嗓子换成乐器，它还是歌剧</h2>
-    <p class="statement" data-reveal>歌剧靠角色、冲突、宣叙、咏叹、重唱、合唱和终曲成立。本剧一件不少，只是没有人唱。</p>
+    <h2 data-reveal>一出没人唱的歌剧，还叫歌剧吗</h2>
+    <p class="statement" data-reveal>歌剧要靠角色、冲突、宣叙调、咏叹调、重唱、合唱和终曲撑起来。这些本剧都有，只是台上没有人唱，声音全从乐器里出。</p>
     <div class="pairs">
       <div class="pair" data-reveal>
         <p class="pair__op">宣叙调：说话、追问、推进</p>
         <p class="pair__me">木梆子《问》</p>
-        <p class="pair__d">咑咑，咑咑咑，咑—咑：一句比一句紧，问的是“你是谁”。</p>
+        <p class="pair__d">“咑咑，咑咑咑，咑—咑”，一遍比一遍急，问的都是同一句：你是谁。</p>
       </div>
       <div class="pair" data-reveal>
         <p class="pair__op">咏叹调：情到顶只能唱</p>
         <p class="pair__me">笛《竹》</p>
-        <p class="pair__d">一口气不断的三分钟，全剧最好听，也最不需要被听懂。</p>
+        <p class="pair__d">笛一口气吹三分钟，中间不换气。这一段不靠词义，听的就是这口气有多长。</p>
       </div>
       <div class="pair" data-reveal>
         <p class="pair__op">重唱：两方第一次同意</p>
         <p class="pair__me">笙《匏》</p>
-        <p class="pair__d">全剧唯一的和声叠出来了，山第一次沉默。</p>
+        <p class="pair__d">笙是八音里唯一能同时出几个音的乐器。它一响，台上第一次有了和声，山那边安静下来。</p>
       </div>
       <div class="pair" data-reveal>
         <p class="pair__op">合唱队：站在旁边应和</p>
         <p class="pair__me">学声众</p>
-        <p class="pair__d">只用拟声词，永远慢半拍。歌队退化成还没学会说话的人。</p>
+        <p class="pair__d">八到十六个人坐在观众席里，跟着台上的东西学声。只出拟声词，总慢半拍。他们的角色，是还没学会说话的人。</p>
       </div>
       <div class="pair" data-reveal>
         <p class="pair__op">终曲：所有人合到一处</p>
         <p class="pair__me">《器之歌》</p>
-        <p class="pair__d">说部、唱部、合部、散部；八方与学声众同一个音、同一个拍——全剧唯一一次。</p>
+        <p class="pair__d">终曲分说、唱、合、散四部。到合部，八方和学声众落在同一个音、同一个拍上，全剧只有这一次。</p>
       </div>
     </div>
-    <p class="why__note" data-reveal><strong>为什么不是音乐会：</strong>音乐会让人听“乐器奏得多好”，歌剧让人追“谁在要什么”。八件乐器各有一个想要的、一个怕的，怕的最后都发生了；它们追问、沉默、坏掉、再合起来。它可以没有布景，不能没有戏。</p>
+    <p class="why__note" data-reveal><strong>为什么不是音乐会：</strong>音乐会的听点是“这件乐器奏得多好”。歌剧要问的是台上谁想要什么，要不到会怎么样。八件乐器各有一件想要的、一件怕的，怕的最后全发生了。没有布景，这出戏也能演；拿掉这些事，它就只剩一段合奏。</p>
     <ul class="why__nots">
-      <li data-reveal><b>不是乐器科普</b>没有解说，没有主持人，不会告诉你“这是埙”。</li>
-      <li data-reveal><b>不是配乐朗诵</b>没有唱词，没有念白：器的“台词”是奏法，人的台词只有拟声词。</li>
-      <li data-reveal><b>不是人声歌剧改器乐版</b>没有唱词，没有语言，也没搬用任何现成旋律。</li>
+      <li data-reveal><b>没有解说</b>没有主持人，乐器也不逐个报名字，观众自己认。</li>
+      <li data-reveal><b>没有词</b>没有唱词，没有念白。器物靠奏法说话，人只出拟声词。</li>
+      <li data-reveal><b>没有现成旋律</b>不搬用任何现成曲调，也不是把人声歌剧改成器乐版。</li>
     </ul>
   </div>
 </section>
@@ -387,29 +387,29 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
       <div class="watch__item" data-reveal>
         <span class="watch__num" aria-hidden="true">一</span>
         <div>
-          <h3>听“断”和“不断”</h3>
-          <p>说＝点、断、计数（梆子、鼓、磬）；唱＝线、连、呼吸（箫、笛、二胡、笙）。分得清这两种，全剧就听懂了。</p>
+          <h3>先分清“断”和“连”</h3>
+          <p>梆子、鼓、磬出的是断开的点，用来计数、追问；箫、笛、二胡、笙出的是连着的一条线，用来唱。分得清这两种，全剧就听懂了。</p>
         </div>
       </div>
       <div class="watch__item" data-reveal>
         <span class="watch__num" aria-hidden="true">二</span>
         <div>
-          <h3>记着第一幕那个悬着的音</h3>
-          <p>箫在《你是谁》里悬了一个长音，一直没落下来，到终曲唱部才落回山自己的那个音。不懂乐理也听得出来：一口气吊到最后一刻才松。</p>
+          <h3>记住第一幕悬着的那个长音</h3>
+          <p>第一幕《你是谁》，箫吹了一个长音，一直没落下来，到终曲的唱部才落回山自己的那个音上。不懂乐理也听得出来，那一口气吊到最后一刻才松。</p>
         </div>
       </div>
       <div class="watch__item" data-reveal>
         <span class="watch__num" aria-hidden="true">三</span>
         <div>
           <h3>数编钟的三击</h3>
-          <p>序幕末第一击，立规矩；水停时第二击，定局；散部第三击，收场。三击走完，全剧结束。</p>
+          <p>序幕末尾第一击，立规矩；《水少》里水停时第二击，定了局；散部第三击，收场。三击走完，全剧结束。</p>
         </div>
       </div>
       <div class="watch__item" data-reveal>
         <span class="watch__num" aria-hidden="true">四</span>
         <div>
           <h3>盯住那支木梆</h3>
-          <p>全剧只有它在数。它一裂，台上就没有钟了：后来碎物的节奏不是谁数出来的，终曲那一个拍靠的是同一口气。</p>
+          <p>从开场起，全剧只有梆子在数拍子。第三幕《合》里它裂了，台上就没有钟了。后面碎物的节奏不是谁数出来的；终曲能落在一个拍上，靠的还是同一口气。</p>
         </div>
       </div>
     </div>
@@ -419,47 +419,47 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
 <!-- ===== 八音 ===== -->
 <section class="bayin section" id="bayin">
   <div class="wrap">
-    <h2 data-reveal>八件人造的东西，各有各怕的</h2>
+    <h2 data-reveal>八件乐器，各有一件怕的事</h2>
     <ul class="bayin__list">
       <li class="bayin__row" data-reveal>
         <span class="bayin__glyph" aria-hidden="true">金</span>
         <h3 class="bayin__name">编钟</h3>
-        <p class="bayin__desc">维持秩序。全剧只说三次，开口即定局。怕：敲完没人听。</p>
+        <p class="bayin__desc">编钟一响，规矩就定了。全剧只响三下，响完就是定局。它怕的是，敲完了没人听。</p>
       </li>
       <li class="bayin__row" data-reveal>
         <span class="bayin__glyph" aria-hidden="true">石</span>
         <h3 class="bayin__name">磬</h3>
-        <p class="bayin__desc">只在高处，应和，不回答。怕：掉下来。</p>
+        <p class="bayin__desc">磬挂在高处，别人问，它应一声，从不回答。它怕掉下来。</p>
       </li>
       <li class="bayin__row" data-reveal>
         <span class="bayin__glyph" aria-hidden="true">土</span>
         <h3 class="bayin__name">埙</h3>
-        <p class="bayin__desc">最老的声音，气多音少，一句要喘三次。怕：漏气。</p>
+        <p class="bayin__desc">埙是最老的声音，气多音少，说一句话要喘三次。它怕漏气。</p>
       </li>
       <li class="bayin__row" data-reveal>
         <span class="bayin__glyph" aria-hidden="true">革</span>
         <h3 class="bayin__name">鼓</h3>
-        <p class="bayin__desc">不参与对话，它是场：谁停它都不停，它一停戏就塌。怕：皮松。</p>
+        <p class="bayin__desc">鼓不跟谁对话，它就是场子本身。谁停它都不停，它一停，戏就塌了。它怕皮松。</p>
       </li>
       <li class="bayin__row" data-reveal>
         <span class="bayin__glyph" aria-hidden="true">丝</span>
         <h3 class="bayin__name">二胡、琵琶</h3>
-        <p class="bayin__desc">情感最满，也最容易碎；水怒起来，是它的扫弦。怕：弦断。</p>
+        <p class="bayin__desc">二胡和琵琶的声音最满，也最容易断。水发怒的那一段，是它们在扫弦。它们怕弦断。</p>
       </li>
       <li class="bayin__row" data-reveal>
         <span class="bayin__glyph" aria-hidden="true">木</span>
         <h3 class="bayin__name">梆子</h3>
-        <p class="bayin__desc">全剧只有它在数，计数、追问：咑咑，咑咑咑。它一裂，台上就没有钟了。怕：开裂。</p>
+        <p class="bayin__desc">梆子管数拍子，也管追问：咑咑，咑咑咑。它一裂，台上就没有钟了。它怕开裂。</p>
       </li>
       <li class="bayin__row" data-reveal>
         <span class="bayin__glyph" aria-hidden="true">匏</span>
         <h3 class="bayin__name">笙</h3>
-        <p class="bayin__desc">全剧唯一的和声体，众人之声。怕：一管不响。</p>
+        <p class="bayin__desc">八音里只有笙能同时叠出几个音，是众人之声。它怕有一管不响。</p>
       </li>
       <li class="bayin__row" data-reveal>
         <span class="bayin__glyph" aria-hidden="true">竹</span>
         <h3 class="bayin__name">笛、箫</h3>
-        <p class="bayin__desc">水不现身，只有它的声音；唯一能唱长句的，一口气不断。怕：没气。</p>
+        <p class="bayin__desc">水不露面，只出声音。长句子只有笛和箫吹得下来，一口气不断。它们怕没气。</p>
       </li>
     </ul>
 
@@ -487,7 +487,7 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
 <!-- ===== 分幕 ===== -->
 <section class="acts" id="acts">
   <div class="wrap acts__head">
-    <h2 data-reveal>从木头应声，到器成歌</h2>
+    <h2 data-reveal>全剧分五场，共十六段</h2>
   </div>
 
   <article class="scene scene--rest">
@@ -498,7 +498,7 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
         <ul class="scene__beats">
           <li data-reveal>开演前十分钟，学声众散坐在观众席里学世界：风、雨、火，还有学观众自己的咳嗽。</li>
           <li data-reveal>暗场，声音依次停。台面上落下三样东西：石 嗒，原木 咚，一瓢水 哗。</li>
-          <li data-reveal>人学得会点，学不会线：学水三次，都断在半路，放弃了。</li>
+          <li data-reveal>人学得会点，学不会连着的一条线。学水学了三次，都在半路断掉，最后放弃了。</li>
           <li data-reveal>木头无人触碰，自己应了两声。金第一击。</li>
         <li class="scene__dur" data-reveal>本场全长 5′</li>
         </ul>
@@ -557,8 +557,8 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
         <ul class="scene__beats">
           <li data-reveal>无水，无人：箫架在架上，没人吹。八件器第一次自己合。</li>
           <li data-reveal><strong>《合》</strong> 2.5′　越合越紧，越紧越碎：磬碎、弦断、埙漏气、梆裂、鼓皮松、钟裂、笙一管不响、笛没气。学声众第一次只听，不学。</li>
-          <li data-reveal><strong>《崩》</strong> 2.5′　碎物接着合：先是节奏，节奏连成线，线成了调，山第一次唱。</li>
-          <li data-reveal><strong>《一句话》</strong> 1′　水说一个干单音：不颤，不连，就一拍——那是山的音。</li>
+          <li data-reveal><strong>《崩》</strong> 2.5′　碎了的器物接着响：先只有节奏，后来连成线，成了调，山第一次唱。</li>
+          <li data-reveal><strong>《一句话》</strong> 1′　水只出一个干单音，不颤，不连，只有一拍。那是山的音。</li>
         <li class="scene__dur" data-reveal>本场全长 6′</li>
         </ul>
       </div>
@@ -578,7 +578,7 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
           <li data-reveal>碎了的器不修好，就这样上台：磬是片，梆是两半，二胡一根弦，埙漏着气，鼓皮松着，钟裂着。</li>
           <li data-reveal><strong>说部</strong>　五件用碎了的样子各说一句，再叠在一起，第一次叠成句法。</li>
           <li data-reveal><strong>唱部</strong>　二胡、笙、笛接过去，唱成一支歌；第一幕悬着的那个长音，终于落回山自己的音。</li>
-          <li data-reveal><strong>合部</strong>　八方与学声众同一个音、同一个拍、同一口气——全剧唯一一次，不差半拍。</li>
+          <li data-reveal><strong>合部</strong>　八方与学声众落在同一个音、同一个拍、同一口气上，全剧只有这一次，不差半拍。</li>
           <li data-reveal><strong>散部</strong>　金第三击；八音渐散；学声众一声“嘘”，渐弱到没有。</li>
         <li class="scene__dur" data-reveal>本场全长 10′</li>
         </ul>
@@ -595,7 +595,7 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
 <section class="script section" id="script">
   <div class="wrap">
     <h2 data-reveal>剧本怎么读</h2>
-    <p class="statement" data-reveal>拟声字就是台上的声音；括号里的话不是台词，是译意——台上一个字不说。每一句说完，都留一秒的空位。</p>
+    <p class="statement" data-reveal>拟声字是台上的声音。括号里的话不是台词，只标意思，台上一个字也不说。每一句说完，留一秒空位。</p>
     <div class="excerpts">
       <article class="excerpt" data-reveal>
         <h3>序幕《未成器》· 木头自己</h3>
@@ -654,7 +654,7 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
 <!-- ===== 学声众 ===== -->
 <section class="voices section" id="voices">
   <div class="wrap">
-    <h2 data-reveal>学得会点，学不会线</h2>
+    <h2 data-reveal>学声众：学什么都差半拍</h2>
     <p class="statement" data-reveal>学声众是副角，八到十六人，开演时坐在观众席里。他们没有词，只有拟声；学每一样东西都慢半拍、低半度、差半口气。</p>
     <div class="voices__grid">
       <button class="voice" type="button" data-say="呼—— 呼—— 呜——">
@@ -676,13 +676,13 @@ figcaption{font-size:var(--fs-sm);line-height:1.7;margin-top:12px;color:var(--in
     <p class="voices__hint" id="voiceHint" aria-live="polite">点一下，让它学一声。学出来的一定不准，这正是他们在剧里的样子。</p>
 
     <div class="ladder">
-      <h3 data-reveal>学准的台阶：全剧都在学声，学得最准的，最后是水</h3>
+      <h3 data-reveal>学准的台阶：最后学得最准的是水</h3>
       <ol class="ladder__list">
-        <li data-reveal><span class="ladder__k">0</span><span>序幕起，一直到全剧：一次都不准——晚半拍，轻一半，低半音。</span></li>
-        <li data-reveal><span class="ladder__k">1</span><span><b>《鼓》</b>　齐了。但不是学，是活。</span></li>
+        <li data-reveal><span class="ladder__k">0</span><span>从序幕起，一直到全剧终了，一次都没准过：晚半拍，轻一半，低半音。</span></li>
+        <li data-reveal><span class="ladder__k">1</span><span><b>《鼓》</b>　齐了。它们本来就在一起，谈不上学。</span></li>
         <li data-reveal><span class="ladder__k">2</span><span><b>《匏》</b>　差得最少，几乎准了。</span></li>
-        <li data-reveal><span class="ladder__k">3</span><span><b>《崩》</b>　第一次学准了：因为那是规整的点。</span></li>
-        <li data-reveal><span class="ladder__k">4</span><span><b>《一句话》</b>　水把山的那一声学了一遍——全剧最准的一次。</span></li>
+        <li data-reveal><span class="ladder__k">3</span><span><b>《崩》</b>　第一次学准了，因为那是规整的点。</span></li>
+        <li data-reveal><span class="ladder__k">4</span><span><b>《一句话》</b>　水把山的那一声学了一遍，全剧最准的一次。</span></li>
         <li data-reveal><span class="ladder__k">5</span><span><b>《器之歌》合部</b>　人器同一个音，不差半拍。</span></li>
       </ol>
     </div>
